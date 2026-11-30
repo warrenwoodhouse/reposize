@@ -1,7 +1,7 @@
 # Repo Size Plugin
 GitHub Plugin by [Warren Woodhouse](https://github.com/warrenwoodhouse).
 
-A plugin that lets you showcase your full size of your repository as a Megabytes, automatically updated daily every 12 hours.
+A plugin that lets you showcase your full size of your repository as Megabytes, automatically updated daily every 12 hours.
 
 If you want to support the work and projects I make, please subscribe to my YouTube channel by [CLICKING HERE](https://youtube.com/user/warrenwoodhouse) to support me.
 
