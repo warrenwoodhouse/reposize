@@ -28,7 +28,7 @@ If you want to support the work and projects I make, please subscribe to my YouT
 # Issues
 If you’ve run into any problems, consult the [GitHub Actions documentation](https://docs.github.com/en/actions) in the [GitHub Docs](https://docs.github.com/).
 
-You can also leave an bug tracker ticket on my forums by [CLICKING HERE](https://github.com/warrenwoodhouse/forums/issues/new?title=Bug%20report%20-%20Repo%20Size%20Plugin&body=&label=bug,plugins).
+You can also leave an bug tracker ticket on my forums by [CLICKING HERE](https://github.com/warrenwoodhouse/forums/issues/new?title=Bug%20report%20-%20Repo%20Size%20Plugin&body=&labels=bug,plugins).
 
 # Other Cool Products
 [CLICK HERE](https://warrenwoodhouse.github.io/#creations) to check out other cool products, apps, plugins, video games and more creations by me.
