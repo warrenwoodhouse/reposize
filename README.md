@@ -1,7 +1,17 @@
 # Repo Size Plugin
-Plugin by [Warren Woodhouse](https://github.com/warrenwoodhouse).
+GitHub Plugin by [Warren Woodhouse](https://github.com/warrenwoodhouse).
 
-A plugin that lets you showcase your full size of your repository as a Megabytes, automatically updated daily every 24 hours.
+A plugin that lets you showcase your full size of your repository as a Megabytes, automatically updated daily every 12 hours.
+
+If you want to support the work and projects I make, please subscribe to my YouTube channel by [CLICKING HERE](https://youtube.com/user/warrenwoodhouse) to support me.
+
+# About
+* Name: Repo Size Plugin
+* Author: [Warren Woodhouse](https://github.com/warrenwoodhouse)
+* Launch Date & Time of Product: 30th November 2026 at 12:01 pm
+* Latest Release: 1.0
+* Platform Support: GitHub, Markdown framework
+* Runs Using: GitHub Actions
 
 # Pages
 * [Demo](https://github.com/warrenwoodhouse#repo-sizes)
@@ -20,10 +30,16 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 <!-- BEGIN REPO SIZES -->
 <!-- END REPO SIZES -->
 
-<sub>Widget made using [GitHub Repo Sizes](https://warrenwoodhouse.github.io/widgets/github/reposizes) by [Warren Woodhouse](https://warrenwoodhouse.github.io/)</sub>
+<sub>Widget made using [GitHub Repo Sizes](https://warrenwoodhouse.github.io/reposize) by [Warren Woodhouse](https://warrenwoodhouse.github.io/)</sub>
 ```
 
-If you’ve run into any problems, consult the GitHub Actions documentation in the GitHub Docs.
+# Issues
+If you’ve run into any problems, consult the [GitHub Actions documentation](https://docs.github.com/en/actions) in the [GitHub Docs](https://docs.github.com/).
+
+You can also leave an issue tracker ticket on my forums by [CLICKING HERE](https://github.com/warrenwoodhouse/forums/issues/new?title=Bug%20report%20-%20Repo%20Size%20Plugin&body=&label=bug,plugins).
+
+# Other Cool Products
+[CLICK HERE](https://warrenwoodhouse.github.io/#creations) to check out other cool products, apps, plugins, video games and more creations by me.
 
 # copyright
 &copy;2026 [Warren Woodhouse](https://github.com/warrenwoodhouse).
