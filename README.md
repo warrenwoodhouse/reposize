@@ -1,16 +1,16 @@
-# Repo Size Plugin
+# GitHub Repo Size Plugin
 GitHub Plugin by [Warren Woodhouse](https://github.com/warrenwoodhouse).
 
-A plugin that lets you showcase your full size of your repository as Megabytes, automatically updated daily every 12 hours. This plugin is only available for use on GitHub but if you manage to get it to work outside of GitHub, please let me know in the [Discussions](https://github.com/warrenwoodhouse/reposize/discussions).
+A plugin that lets you showcase your full size of your repository as Kilobytes, automatically updated daily every 12 hours. This plugin is only available for use on GitHub but if you manage to get it to work outside of GitHub, please let me know in the [Discussions](https://github.com/warrenwoodhouse/reposize/discussions).
 
 If you want to support the work and projects I make, please subscribe to my YouTube channel by [CLICKING HERE](https://youtube.com/user/warrenwoodhouse) to support me.
 
 # About
-* Name: Repo Size Plugin
+* Name: GitHub Repo Size Plugin
 * Author: [Warren Woodhouse](https://github.com/warrenwoodhouse)
 * Launch Date & Time of Product: 30th November 2026 at 12:01 pm
 * Latest Release: 1.0
-* Platform Support: GitHub, Markdown framework
+* Platform Support: Markdown framework on GitHub
 * Runs Using: GitHub Actions
 
 # Pages
