@@ -4,7 +4,7 @@ Plugin by [Warren Woodhouse](https://github.com/warrenwoodhouse).
 A plugin that lets you showcase your full size of your repository as a Megabytes, automatically updated daily every 24 hours.
 
 # Pages
-* Demo
+* [Demo](https://github.com/warrenwoodhouse#repo-sizes)
 
 # Installation Instructions
 1. Click the link at the top of this page to install this repository as a template and start working on it through your own account
